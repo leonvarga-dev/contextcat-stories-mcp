@@ -131,6 +131,15 @@ node bin/contextcat-stories-mcp.js hub nl
 - **ContextCat on iPhone & iPad** (Episode 2+, daily news, PDF/EPUB imports, synchronized audio & spaced-repetition cards): [App Store](https://apps.apple.com/app/id6737737343)
 - **ContextCat on Android:** [Google Play](https://play.google.com/store/apps/details?id=com.canerg.contextcat)
 
+## Glama MCP Server Listing
+
+[![ContextCat Stories MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/leonvarga-dev/contextcat-stories-mcp/badges/card.svg)](https://glama.ai/mcp/servers/leonvarga-dev/contextcat-stories-mcp)
+
+View [ContextCat Stories MCP on Glama](https://glama.ai/mcp/servers/leonvarga-dev/contextcat-stories-mcp) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
