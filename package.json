@@ -1,0 +1,48 @@
+{
+  "name": "contextcat-stories-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and CLI to fetch live graded mystery short stories (A1–C1) across 39 languages from ContextCat (contextcat.app).",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "contextcat-stories-mcp": "./bin/contextcat-stories-mcp.js"
+  },
+  "scripts": {
+    "start": "node ./bin/contextcat-stories-mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "language-learning",
+    "graded-readers",
+    "short-stories",
+    "danish",
+    "spanish",
+    "japanese",
+    "cefr"
+  ],
+  "author": "Leon Varga",
+  "license": "MIT",
+  "homepage": "https://contextcat.app/read",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonvarga-dev/contextcat-stories-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leonvarga-dev/contextcat-stories-mcp/issues"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ]
+}
