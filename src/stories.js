@@ -160,7 +160,12 @@ function htmlToReadableText(html) {
  * Fetch Markdown from contextcat.app with `Accept: text/markdown` and clean `.md` / HTML fallback.
  */
 export async function fetchContextCatMarkdown(urlPath, { fetchImpl = globalThis.fetch, timeoutMs = 15000 } = {}) {
-  const url = urlPath.startsWith('http') ? urlPath : `${BASE_URL}${urlPath}`;
+  const rawUrl = urlPath.startsWith('http') ? urlPath : `${BASE_URL}${urlPath}`;
+  const parsed = new URL(rawUrl);
+  if (parsed.origin !== BASE_URL) {
+    throw new Error(`Refusing non-ContextCat origin: ${parsed.origin}`);
+  }
+  const url = parsed.toString();
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
 
