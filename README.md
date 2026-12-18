@@ -1,5 +1,7 @@
 # contextcat-stories-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-leonvarga-dev-contextcat-stories-mcp-159dbc16/badge.svg)](https://www.tensorblock.co/mcp/servers/github-leonvarga-dev-contextcat-stories-mcp-159dbc16)
+
 Zero-dependency Model Context Protocol (MCP) server and CLI for fetching live graded mystery short stories (CEFR **A1–A2**, **B1–B2**, and **C1**) across **39 languages** from [ContextCat](https://contextcat.app/read) via native `Accept: text/markdown` endpoints.
 
 Give Claude, Cursor, or any MCP-compatible tutor assistant instant access to 118 original Episode 1 stories for reading comprehension, vocabulary quizzes, grammar breakdowns, and bilingual practice — with direct links to the free tap-to-explain web reader.
