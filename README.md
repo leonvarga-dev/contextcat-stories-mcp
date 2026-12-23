@@ -131,6 +131,18 @@ node bin/contextcat-stories-mcp.js hub nl
 - **ContextCat on iPhone & iPad** (Episode 2+, daily news, PDF/EPUB imports, synchronized audio & spaced-repetition cards): [App Store](https://apps.apple.com/app/id6737737343)
 - **ContextCat on Android:** [Google Play](https://play.google.com/store/apps/details?id=com.canerg.contextcat)
 
+## Companion Zero-Upload Browser Reading Tools & 60 Book/Manga Difficulty Dossiers
+
+Alongside this repository, we also publish **8 free, 100% client-side browser reading utilities** (zero file uploads, no sign-up) and **60 foreign book & manga difficulty dossiers** calibrated to CEFR and JLPT:
+
+- **[8 Free Browser Reading Tools Hub](https://contextcat.app/tools)** — Zero-upload utilities for foreign-language readers and expats.
+- **[EPUB & TXT Reading Level Analyzer (CEFR A1–C2)](https://contextcat.app/tools/epub-pdf-reading-level)** — Drop any DRM-free `.epub` or `.txt` file locally (parsed client-side via browser `DecompressionStream`) to estimate CEFR level, unique vocabulary, reading time, and the 25 hardest words.
+- **[Japanese JLPT Level (N5–N1) & Kanji Density Checker](https://contextcat.app/tools/japanese-jlpt-kanji-checker)** — Estimate JLPT tier, kanji-vs-kana ratio, and inspect every unique kanji tagged N5–N1 locally.
+- **[German Compound Word Splitter & `der/die/das` Checker](https://contextcat.app/tools/german-compound-word-splitter)** — Splits long German compound nouns (`Aufenthaltsgenehmigung`, `Krankenversicherungskarte`, etc.), highlights *Fugenlaut* linkers (`-s-`, `-n-`, `-er-`), and predicts gender from the final head noun.
+- **[95% / 98% Reading Comprehension & Vocabulary Calculator](https://contextcat.app/tools/vocab-coverage-calculator)** — Models unknown words per 300-word page and text coverage based on Nation & Laufer's coverage thresholds.
+- **[60 Foreign Book & Manga Reading Difficulty Dossiers](https://contextcat.app/books)** — Including [*Yotsuba&!* in Japanese (A1–A2 / JLPT N5–N4)](https://contextcat.app/books/yotsuba-japanese) and [*Harry Potter y la piedra filosofal* in Spanish (B1–B2)](https://contextcat.app/books/harry-potter-spanish).
+- **[Free Spanish Short Stories (A1–B2) with Translation](https://contextcat.app/read/spanish-short-stories)** — Read graded Spanish stories in the browser with tap-to-explain word meanings.
+
 ## Glama MCP Server Listing
 
 [![ContextCat Stories MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/leonvarga-dev/contextcat-stories-mcp/badges/card.svg)](https://glama.ai/mcp/servers/leonvarga-dev/contextcat-stories-mcp)
